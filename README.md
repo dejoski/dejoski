@@ -8,6 +8,16 @@ I focus on systems that are reliable, observable, and composable. If it cannot r
 
 ---
 
+## Live sites
+
+- **Osceola Sod Solutions** — sod & irrigation, Osceola County FL: [osceolasodsolutions.top](https://osceolasodsolutions.top) · [osceolasod.com](https://www.osceolasod.com)
+- **Orlando Pest Pros** — pest control, Orlando metro: [orlando-pest-pros.pages.dev](https://orlando-pest-pros.pages.dev)
+- **Central Florida Well Pros** — well repair & pump replacement: [dejoski.github.io/central-florida-well-pros](https://dejoski.github.io/central-florida-well-pros/)
+- **Bibleway** — Bible reader & study tools: [dejoski.github.io](https://dejoski.github.io/)
+- **Contexo** — daily word game: [dejoski.github.io/contexo](https://dejoski.github.io/contexo/)
+
+---
+
 ## Current projects
 
 https://www.osceolasod.com/ - Rebuilt a local companies website for SEO, automation, and chatbots. As well as managing their ads saving them hundreds a month and removing vendor lockin.
